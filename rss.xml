@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/scripts/pretty-feed-v3.xsl" type="text/xsl"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:h="http://www.w3.org/TR/html4/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Jakub Pniewski</title><description>Dolor sit amet, consectetur adipiscing elit</description><link>https://xweinp.github.io</link><item><title>Sed do eiusmod tempor</title><link>https://xweinp.github.io/blog/post-3</link><guid isPermaLink="true">https://xweinp.github.io/blog/post-3</guid><description>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</description><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.&lt;/p&gt;
+&lt;h2&gt;Duis aute irure&lt;/h2&gt;
+&lt;p&gt;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Excepteur sint occaecat cupidatat&lt;/li&gt;
+&lt;li&gt;Non proident, sunt in culpa&lt;/li&gt;
+&lt;li&gt;Qui officia deserunt mollit anim&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;print(&quot;lorem ipsum&quot;)
+&lt;/code&gt;&lt;/pre&gt;</content:encoded></item><item><title>Consectetur adipiscing elit</title><link>https://xweinp.github.io/blog/post-2</link><guid isPermaLink="true">https://xweinp.github.io/blog/post-2</guid><description>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</description><pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.&lt;/p&gt;
+&lt;h2&gt;Duis aute irure&lt;/h2&gt;
+&lt;p&gt;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Excepteur sint occaecat cupidatat&lt;/li&gt;
+&lt;li&gt;Non proident, sunt in culpa&lt;/li&gt;
+&lt;li&gt;Qui officia deserunt mollit anim&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;print(&quot;lorem ipsum&quot;)
+&lt;/code&gt;&lt;/pre&gt;</content:encoded></item><item><title>Lorem ipsum dolor sit amet</title><link>https://xweinp.github.io/blog/post-1</link><guid isPermaLink="true">https://xweinp.github.io/blog/post-1</guid><description>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</description><pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.&lt;/p&gt;
+&lt;h2&gt;Duis aute irure&lt;/h2&gt;
+&lt;p&gt;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Excepteur sint occaecat cupidatat&lt;/li&gt;
+&lt;li&gt;Non proident, sunt in culpa&lt;/li&gt;
+&lt;li&gt;Qui officia deserunt mollit anim&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;print(&quot;lorem ipsum&quot;)
+&lt;/code&gt;&lt;/pre&gt;</content:encoded></item></channel></rss>
